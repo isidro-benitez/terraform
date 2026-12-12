@@ -1,0 +1,12 @@
+# Copiar este archivo a `terraform.tfvars` y ajustar según tu proyecto
+
+project_name      = "auy1103-eft"
+environment       = "dev"
+region            = "us-east-1"
+vpc_cidr          = "10.0.0.0/16"
+enable_monitoring = false
+
+extra_tags = {
+  Asignatura = "AUY1103"
+  Evaluacion = "EFT"
+}
